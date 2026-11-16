@@ -10,7 +10,7 @@ Di guild ini, acara kumpul bersama—misalnya game night atau pertemuan tabletop
 
 **Cara membuka:** klik **Events** di bilah atas.
 
-![Papan Events dengan label THE GUILD HALL, judul Gather with the guild, tulisan 1 event on the board, kolom pencarian, dan bagian atas kartu Event berlabel Recruiting](../images/pengunjung-event-1.png)
+![Papan Events dengan label THE GUILD HALL, judul Gather with the guild, tulisan 0 events on the board, kolom Search events by title (min. 3 characters)…, tombol Filters, serta No events found dan No events on the board yet. Return soon, adventurer.](../images/pengunjung-event-1.png)
 
 Di bagian atas ada label **THE GUILD HALL**, judul **Gather with the guild**, keterangan "Guild gatherings, game nights and tabletop meetups. Pick an event, join in, and meet your fellow adventurers.", serta jumlah Event yang sedang tertempel, misalnya "1 event on the board" atau "0 events on the board".
 
@@ -28,6 +28,8 @@ Untuk kembali ke daftar lengkap, kosongkan kolom pencarian.
 3. Di **Location**, pilih **Anywhere**, **Online**, atau **Offline**.
 4. Klik **Apply**.
 
+![Panel Filters terbuka di papan Events, berisi Status (All statuses), Location (Anywhere), serta tombol Clear dan Apply](../images/pengunjung-event-filter-1.png)
+
 Angka kecil di tombol **Filters** menunjukkan berapa saringan yang sedang aktif. Klik **Clear** di dalam panel untuk menghapus saringan status dan lokasi.
 
 Papan ini hanya menampilkan Event yang sedang buka atau sudah selesai. Event yang masih disiapkan, dibatalkan, atau diarsipkan tidak muncul di sini.
@@ -44,6 +46,8 @@ Setiap kartu menampilkan:
 - jatah party, misalnya "Up to 6 adventurers", atau **No party size limit**,
 - nama **Host** (klik untuk membuka kartu petualangnya).
 
+![Kartu Event Test Manual Event berlabel Recruiting dan Online, deskripsi Event tes untuk screenshot manual. Akan dihapus., tanggal Fri, 20 Nov 2026, 0 joined, Up to 6 adventurers, dan Host Yonaka, dengan tulisan Showing 1–1 of 1 events](../images/pengunjung-event-2.png)
+
 ### Berpindah halaman
 
 Setiap halaman memuat 12 Event. Di bawah daftar ada tulisan seperti "Showing 1–12 of 30 events". Klik nomor halaman atau panah kiri dan kanan untuk berpindah.
@@ -54,8 +58,6 @@ Setiap halaman memuat 12 Event. Di bawah daftar ada tulisan seperti "Showing 1�
 - Kalau memang belum ada Event, muncul **No events found** dengan catatan **No events on the board yet. Return soon, adventurer.**
 - Kalau papan gagal dimuat, muncul **The scrolls could not be fetched**. Klik **Try again**.
 
-![Papan Events yang masih kosong: THE GUILD HALL, Gather with the guild, 0 events on the board, kolom pencarian, dan ikon gulungan di kotak kosong](../images/pengunjung-event-kosong.png)
-
 ## Detail Event
 
 **Untuk apa:** membaca keterangan lengkap sebuah Event, melihat siapa saja yang ikut, lalu bergabung atau keluar dari party.
@@ -64,7 +66,7 @@ Setiap halaman memuat 12 Event. Di bawah daftar ada tulisan seperti "Showing 1�
 
 **Cara membuka:** klik judul Event di papan Events.
 
-![Detail Event Test Manual Event dengan tombol All events, placeholder spanduk, label Recruiting dan Online, serta bagian The Briefing](../images/pengunjung-event-detail-1.png)
+![Detail Event dengan The Briefing, The Party yang masih kosong (No adventurers have joined yet), Tavern Talk, dan panel The Quest Scroll berisi Recruiting, Starts Friday, 20 Nov 2026 · 19:00, Party size Up to 6 adventurers, Location · Online Discord, Open feedback form, 1 EXP, tombol Join the party, catatan Anyone may join this event., serta Host Yonaka](../images/pengunjung-event-detail-1.png)
 
 Halaman ini berisi:
 
@@ -82,9 +84,7 @@ Halaman ini berisi:
 - **Tavern Talk**: komentar dan reaksi para petualang tentang Event ini. Berbeda dengan halaman Story, di halaman Event bagian ini ada **sebelum** Chronicle. Lihat [Tavern Talk](#tavern-talk) di bawah.
 - **Chronicle**: tanggal **Posted** (diterbitkan) dan **Last updated** (terakhir diubah).
 
-![Detail Event sebelum bergabung: The Briefing, The Party yang masih kosong dengan tulisan No adventurers have joined yet, dan panel The Quest Scroll berisi Starts, Party size, Location Online, Feedback form, serta 1 EXP](../images/pengunjung-event-detail-2.png)
-
-![Detail Event setelah bergabung: The Party menampilkan Yonaka berlabel Enlisted, dengan catatan 1 adventurer has joined · up to 6 adventurers](../images/pengunjung-event-detail-3.png)
+![Detail Event setelah bergabung: The Party menampilkan Yonaka berlabel Enlisted dengan catatan 1 adventurer has joined · up to 6 adventurers, serta tombol Leave the party dan catatan Thou art enlisted in this event.](../images/pengunjung-event-detail-2.png)
 
 Di ponsel, tombol bergabung tampil di bilah bawah layar.
 
@@ -94,6 +94,9 @@ Di ponsel, tombol bergabung tampil di bilah bawah layar.
 
 1. Buka detail Event.
 2. Kalau kamu belum masuk, tombolnya bertuliskan **Join the party** dengan catatan **Log in to enlist in this event.** Klik tombol itu, masuk ke akunmu, dan kamu akan dikembalikan ke halaman Event ini.
+
+![Detail Event saat belum masuk: The Party dengan Yonaka berlabel Enlisted, Tavern Talk berisi Join the conversation, dan The Quest Scroll dengan tombol Join the party serta catatan Log in to enlist in this event.](../images/pengunjung-event-detail-tamu.png)
+
 3. Kalau sudah masuk, di bawah tombol ada catatan **Anyone may join this event.** Klik **Join the party**. Kamu langsung bergabung tanpa jendela konfirmasi.
 
 **Hasilnya:** muncul pesan **Joining the party...**, lalu **Welcome to the party, adventurer!** Namamu masuk ke daftar **The Party** dengan label **Enlisted**. Tombolnya berganti menjadi **Leave the party**, dan catatan di bawahnya berubah menjadi **Thou art enlisted in this event.** Event ini juga muncul di halaman [My Events](../pemain/events.md).
@@ -107,7 +110,7 @@ Di ponsel, tombol bergabung tampil di bilah bawah layar.
 3. Jendela **Leave the party?** muncul dengan pesan "Thou shalt be struck from the roster of “(judul Event)”. Thou may rejoin while the event is still open."
 4. Klik **Leave the party** untuk keluar, atau **Stay** untuk batal.
 
-![Jendela Leave the party? dengan pesan Thou shalt be struck from the roster, serta tombol Stay dan Leave the party](../images/pengunjung-event-leave-1.png)
+![Jendela Leave the party? dengan pesan Thou shalt be struck from the roster of "Test Manual Event". Thou may rejoin while the event is still open., serta tombol Stay dan Leave the party](../images/pengunjung-event-leave-1.png)
 
 **Hasilnya:** muncul pesan **Leaving the party...**, lalu **You have left the party**, dan namamu hilang dari daftar. Kamu bisa bergabung lagi selama Event masih buka.
 
@@ -144,16 +147,8 @@ Sebagai pengunjung, kamu bisa:
 
 Di tempat kotak komentar, pengunjung melihat ajakan **Join the conversation** dengan catatan **Log in to leave a comment on this event.** dan tombol **Log in to comment**. Klik tombol itu, masuk ke akunmu, dan kamu akan dikembalikan ke halaman Event ini untuk mulai menulis.
 
-![Tavern Talk saat belum masuk: Join the conversation, Log in to leave a comment on this event, tombol Log in to comment, serta No comments yet dan Be the first to speak at this table](../images/pengunjung-event-tavern-talk.png)
-
-Kalau kamu membuka detail Event saat belum masuk, ajakan masuk itu tampil di bawah **The Party**, bersama daftar anggota yang sudah bergabung.
-
-![Detail Event saat belum masuk: The Briefing, The Party dengan Yonaka berlabel Enlisted, dan Tavern Talk yang menampilkan Join the conversation serta tombol Log in to comment](../images/pengunjung-event-detail-tamu.png)
+![Tavern Talk saat belum masuk: 0 comments, Join the conversation, Log in to leave a comment on this event., tombol Log in to comment, serta No comments yet dan Be the first to speak at this table.](../images/pengunjung-event-tavern-talk.png)
 
 Kalau belum ada yang berkomentar, muncul **No comments yet** ("Be the first to speak at this table."). Kalau komentar gagal dimuat, muncul **The comments could not be read.** Klik **Try again**.
 
 Cara menulis, membalas, mengubah, menghapus, dan memberi reaksi ada di [Tavern Talk: komentar, balasan, dan reaksi](../pemain/komentar.md). Di halaman Event, kotak komentar bertuliskan **Share thy thoughts on this event...**.
-
-Kalau sudah ada komentar, daftarnya tampil di bawah kotak, lengkap dengan tombol **Reply** dan menu titik tiga.
-
-![Tavern Talk di halaman Event dengan 1 comment dari Yonaka, teks Komentar tes untuk manual, akan dihapus, tombol Reply, dan ikon titik tiga](../images/pemain-event-tavern-2.png)

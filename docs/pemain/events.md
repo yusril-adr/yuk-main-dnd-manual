@@ -6,7 +6,7 @@
 
 **Cara membuka:** di menu samping, di bawah **Board**, klik **Events**. Halaman yang terbuka berjudul **My Events** dengan keterangan **Events you have joined.**
 
-![Halaman My Events yang masih kosong, dengan kolom pencarian, tulisan No events yet, dan tombol Browse events](../images/pemain-events-1.png)
+![Halaman My Events yang masih kosong, dengan kolom Search by title (min. 3 characters)…, pilihan All statuses dan Any seat, tulisan No events yet, dan tombol Browse events](../images/pemain-events-1.png)
 
 Halaman **My Events** menampilkan kartu untuk setiap Event yang kamu ikuti:
 
@@ -19,7 +19,7 @@ Halaman **My Events** menampilkan kartu untuk setiap Event yang kamu ikuti:
 
 Label di halaman ini berbeda dengan halaman Event publik: status yang di papan publik ditulis **Recruiting** di sini menjadi **Published**, dan posisi **Enlisted** di sini menjadi **Registered**. Artinya sama; lihat [Hadiah Event](../pengunjung/event.md#hadiah-event).
 
-![Halaman My Events berisi satu kartu Event Test Manual Event berstatus Published, host Yonaka, tanggal Fri, 20 Nov 2026 · 19:00, label Registered, dan jumlah anggota 1 / 6](../images/pemain-events-2.png)
+![Halaman My Events dengan saringan All statuses dan Any seat, satu kartu Event Test Manual Event berstatus Published, host Yonaka, tanggal Fri, 20 Nov 2026 · 19:00, label Registered, jumlah anggota 1 / 6, dan tulisan Showing 1–1 of 1](../images/pemain-events-2.png)
 
 ### Mencari dan menyaring
 
@@ -45,11 +45,11 @@ Setiap halaman memuat 12 Event. Di bawah daftar ada tulisan seperti "Showing 1�
 
 **Cara membuka:** klik judul Event di halaman **My Events**.
 
-![Event Detail dengan jejak My Events, judul Event Detail, placeholder spanduk, judul Test Manual Event, label Published, alamat /test-manual-event, dan kartu Event Details](../images/pemain-event-detail-1.png)
+![Event Detail dengan jejak My Events > Test Manual Event, judul Event Detail, placeholder spanduk ikon kalender, judul Test Manual Event, label Published, alamat pendek yang bisa diklik, kartu Event Details, dan awal Event Info berisi Party Size Up to 6 adventurers](../images/pemain-event-detail-1.png)
 
 Halaman **Event Detail** berisi:
 
-- Spanduk: gambar (atau placeholder), judul, status, dan alamat pendek Event (misalnya "/test-manual-event"). Kalau Event itu bisa dilihat di papan publik, alamat pendek itu bisa diklik (ada ikon panah kecil di sebelahnya; keterangannya **View public page**) dan membuka halaman Event publiknya di tab baru, misalnya untuk dibagikan ke teman. Untuk status lain, alamat pendek hanya berupa teks biasa.
+- Spanduk: gambar (atau placeholder), judul, status, dan alamat pendek Event. Kalau Event itu bisa dilihat di papan publik, alamat pendek itu bisa diklik (ada ikon panah kecil di sebelahnya; keterangannya **View public page**) dan membuka halaman Event publiknya di tab baru, misalnya untuk dibagikan ke teman. Untuk status lain, alamat pendek hanya berupa teks biasa.
 - **Event Details**: keterangan lengkap Event (atau **No description has been written for this event yet.**).
 - **Event Info**:
   - **Party Size**, misalnya "Up to 6 adventurers" (atau **No limit**),
@@ -59,6 +59,8 @@ Halaman **Event Detail** berisi:
   - **Feedback Form**, berisi tautan **Open feedback form** ke formulir umpan balik dari Host. Baris ini hanya muncul kalau Host menambahkan tautan formulir.
 - **Chronicle**: **Written By** (nama Host, klik untuk membuka kartu petualangnya), **Recorded** (tanggal dibuat), dan **Last Updated**.
 - **Party**: foto anggota party.
+
+![Bagian bawah Event Detail: Event Info berisi 1 EXP, Starts Fri, 20 Nov 2026 · 19:00, Location · Online Discord, dan Open feedback form; Chronicle dengan Written By Yonaka, Recorded dan Last Updated 16 Nov 2026, 16:42; serta kartu Party](../images/pemain-event-detail-2.png)
 
 Tautan **Open location map** dan **Open feedback form** terbuka di tab baru, jadi halaman Event Detail tetap terbuka.
 

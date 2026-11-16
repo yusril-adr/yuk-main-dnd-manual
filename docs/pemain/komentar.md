@@ -26,7 +26,7 @@
 
 Di halaman Event, kotaknya bertuliskan **Share thy thoughts on this event...**. Tampilan dan caranya sama.
 
-![Tavern Talk di halaman Event yang masih kosong: 0 comments, kotak Share thy thoughts on this event..., tombol Post comment, pedoman Keep the tavern friendly, dan No comments yet](../images/pemain-event-tavern-1.png)
+![Tavern Talk di halaman Event yang masih kosong: 0 comments, kotak Share thy thoughts on this event..., penghitung 0/1000, tombol Post comment, pedoman Keep the tavern friendly, serta No comments yet dan Be the first to speak at this table.](../images/pemain-event-tavern-1.png)
 
 
 ## Menulis komentar

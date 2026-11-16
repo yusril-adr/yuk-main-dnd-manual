@@ -51,11 +51,13 @@ nav:
   - Untuk pengunjung:
       - Beranda: pengunjung/beranda.md
       - Papan Story dan detail Story: pengunjung/quest.md
+      - Papan Events dan detail Event: pengunjung/event.md
       - Guildmates dan kartu petualang: pengunjung/guildmates.md
-      - Events dan Goods (segera hadir): pengunjung/event-dan-barang.md
+      - Goods (segera hadir): pengunjung/barang.md
   - Untuk pemain:
       - Memilih role (Switch Role): pemain/ganti-role.md
       - Dashboard dan Story-ku (My Stories): pemain/dashboard.md
+      - Event-ku (My Events): pemain/events.md
       - "Tavern Talk: komentar, balasan, dan reaksi": pemain/komentar.md
       - Saldo EXP dan Gold (Balances): pemain/saldo.md
       - Profil dan Pengaturan (Settings): pemain/profil-dan-pengaturan.md

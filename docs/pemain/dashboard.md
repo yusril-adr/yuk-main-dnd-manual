@@ -101,4 +101,4 @@ Kalau belum ada anggota, muncul **No adventurers have joined this party yet.**
 
 ## Events dan Goods di Board
 
-Di menu samping, di bawah **Board**, ada juga **Events** dan **Goods**. Keduanya masih menampilkan **Coming Soon** (**This page is still under development.**).
+Di menu samping, di bawah **Board**, **Events** membuka halaman [My Events](events.md), yaitu Event yang sudah kamu ikuti. **Goods** masih menampilkan **Coming Soon** (**This page is still under development.**).

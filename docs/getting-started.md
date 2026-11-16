@@ -109,7 +109,7 @@ Setelah masuk, klik **Dashboard** di bilah atas. Di Dashboard ada menu samping b
 
 - logo **YukMainDnD** di paling atas, dengan ikon bahasa dan ikon tema di sebelahnya,
 - **Dashboard**: halaman sambutan bertuliskan "Welcome, (namamu)".
-- **Board**: berisi **Stories** (membuka halaman **My Stories**, yaitu Story yang kamu ikuti), **Events**, dan **Goods**. Kelompok ini muncul kalau role aktifmu adalah Player.
+- **Board**: berisi **Stories** (membuka halaman **My Stories**, yaitu Story yang kamu ikuti), **Events** (membuka halaman **My Events**, yaitu Event yang kamu ikuti), dan **Goods** (masih **Coming Soon**). Kelompok ini muncul kalau role aktifmu adalah Player.
 - **Master**: berisi **Stories**, tempat Dungeon Master mengelola Story. Kelompok ini muncul kalau role aktifmu adalah Dungeon Master (dan kelompok **Board** tidak tampil). Lihat [Ikhtisar Dungeon Master](dungeon-master/ikhtisar.md).
 
 Menu yang tampil mengikuti role yang sedang aktif. Role yang terlihat di situs antara lain **Player** dan **Dungeon Master**.

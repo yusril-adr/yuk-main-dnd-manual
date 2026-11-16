@@ -104,9 +104,13 @@ Itu memang berbeda: Beranda menampilkan Legends **bulan lalu**, sedangkan halama
 
 Setelah memilih foto di Pengaturan, kamu masih perlu klik **Save**. Lihat [Mengganti foto profil](pemain/profil-dan-pengaturan.md#mengganti-foto-profil).
 
-### Apakah Events dan Goods sudah bisa dipakai?
+### Apakah Events sudah bisa dipakai?
 
-Belum. Keduanya masih menampilkan **Coming Soon**.
+Sudah. Kamu bisa melihat papan Events, membuka detail Event, bergabung atau keluar dari party, dan berkomentar di Tavern Talk. Event yang sudah kamu ikuti tampil di halaman **My Events**. Lihat [Papan Events dan detail Event](pengunjung/event.md) dan [Event-ku (My Events)](pemain/events.md).
+
+### Apakah Goods sudah bisa dipakai?
+
+Belum. Halaman **Goods** masih menampilkan **Coming Soon** (**This page is still under development.**).
 
 ### Ke mana aku bisa melaporkan bug atau memberi saran?
 

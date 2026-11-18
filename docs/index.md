@@ -4,6 +4,14 @@ Selamat datang di Tavern, petualang! 🎲
 
 YukMainDnD adalah rumah online untuk guild tabletop RPG YukMainDnD. Di sini kamu bisa melihat Story (sesi permainan) yang sedang mencari pemain, melihat Event (acara guild), kenalan dengan para Guildmates, ikut atau keluar dari sebuah party, dan memantau EXP serta Gold yang sudah kamu kumpulkan. Dungeon Master juga memakai aplikasi yang sama untuk membuat dan menjalankan Story.
 
+<figure markdown="span">
+  <video controls preload="metadata" playsinline poster="videos/yukmaindnd-overview-poster.jpg" style="width:100%;max-width:960px;border-radius:8px;">
+    <source src="videos/yukmaindnd-overview.mp4" type="video/mp4">
+    Browser kamu belum bisa memutar video ini. <a href="videos/yukmaindnd-overview.mp4">Unduh videonya di sini</a>.
+  </video>
+  <figcaption>Tur singkat YukMainDnD (1 menit)</figcaption>
+</figure>
+
 Panduan ini ditulis untuk tiga jenis pembaca:
 
 | Kamu adalah… | Yang bisa kamu lakukan | Mulai baca dari |

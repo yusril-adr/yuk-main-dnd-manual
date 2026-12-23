@@ -8,7 +8,7 @@
 
 **Cara membuka:** klik **Guildmates** di bilah atas, atau **See all guildmates** di Beranda.
 
-![Halaman Guildmates dengan judul Meet thy fellow adventurers, papan Legends of October, dan awal The Guild Roll](../images/pengunjung-guildmates-1.png)
+![Halaman Guildmates bulan berjalan dengan Legends of December, panah bulan di kedua sisi DECEMBER 2026, papan Dungeon Masters dan Heroes dengan keterangan "+N EXP so far", dan awal The Guild Roll](../images/pengunjung-guildmates-1.png)
 
 ### The Guild Hall
 
@@ -16,7 +16,7 @@ Di bagian atas ada label **THE GUILD HALL**, judul **Meet thy fellow adventurers
 
 ### Legends bulan ini
 
-Bagian **Legends of …** (misalnya **Legends of October**) berisi dua papan peringkat:
+Bagian **Legends of …** (misalnya **Legends of December**) berisi dua papan peringkat:
 
 - **Dungeon Masters of …**: tiga DM dengan tambahan EXP bersih terbanyak bulan ini.
 - **Heroes of …**: tiga pemain dengan tambahan EXP bersih terbanyak bulan ini.
@@ -29,7 +29,21 @@ Setiap tempat menampilkan nama (klik untuk membuka kartu petualang), total EXP-n
 
 Di layar kecil, kedua papan ini ditampilkan bergantian. Ketuk tab **Dungeon Masters** atau **Heroes** untuk berpindah.
 
-Kalau belum ada yang mengumpulkan EXP bulan ini, muncul pesan seperti **No legends yet in October. The tavern awaits.**
+Kalau belum ada yang mengumpulkan EXP bulan ini, muncul pesan seperti **No legends yet in December. The tavern awaits.**
+
+### Melihat Legends bulan sebelumnya
+
+Kamu bisa melihat Legends bulan-bulan sebelumnya.
+
+1. Di bawah judul **Legends of …**, klik panah kiri (**Previous month**) di sebelah nama bulan, misalnya "DECEMBER 2026".
+2. Papan berganti ke bulan sebelumnya, misalnya **Legends of November**, dan alamat halaman menyimpan bulan itu (misalnya `?month=2026-11`), jadi kamu bisa membagikan tautannya.
+3. Klik panah kiri lagi untuk mundur lebih jauh. Untuk maju, klik panah kanan (**Next month**).
+
+Di bulan sebelumnya, tambahan EXP di setiap tempat ditulis dengan keterangan **earned** (misalnya "+2 EXP earned"), bukan **so far** seperti di bulan berjalan.
+
+Panah kanan tidak bisa diklik saat kamu sedang melihat bulan berjalan, karena tidak ada Legends bulan depan. Kalau bulan yang kamu lihat berasal dari tahun lain, judulnya menyertakan tahun, misalnya **Legends of December 2025**.
+
+![Halaman Guildmates setelah panah Previous month diklik: Legends of November dengan keterangan "+N EXP earned", satu tempat Unclaimed, dan panah Next month](../images/pengunjung-guildmates-legends-bulan-1.png)
 
 ### The Guild Roll
 

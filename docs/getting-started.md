@@ -70,12 +70,12 @@ YukMainDnD bisa ditampilkan dalam mode **Light** (terang), **Dark** (gelap), ata
 Di setiap halaman publik ada bilah atas berisi:
 
 - logo **YukMainDnD** di kiri: kembali ke Beranda;
-- menu **Guildmates**, **Stories** (papan Story), **Events**, dan **Goods** di tengah. Menu halaman yang sedang kamu buka tampil berbingkai;
+- menu **Guildmates**, **Stories** (papan Story), **Events**, **Schedules** (kalender jadwal Story dan Event), dan **Goods** di tengah. Menu halaman yang sedang kamu buka tampil berbingkai;
 - ikon bahasa dan ikon tema, lalu tombol merah **Log in** di kanan kalau kamu belum masuk, atau tombol **Dashboard** dan menu avatar kalau sudah. Lihat [Mengganti bahasa](#mengganti-bahasa) dan [Mengganti tema (terang/gelap)](#mengganti-tema-teranggelap).
 
 Di layar kecil (ponsel), menu ini disimpan di balik ikon tiga garis. Ketuk ikon itu untuk membuka panel **Menu**.
 
-![Bilah atas berisi logo YukMainDnD, menu Guildmates, Stories, Events, Goods, ikon bahasa, ikon tema, dan tombol Log in](images/mulai-navigasi-1.png)
+![Bilah atas berisi logo YukMainDnD, menu Guildmates, Stories, Events, Schedules, Goods, ikon bahasa, ikon tema, dan tombol Log in](images/mulai-navigasi-1.png)
 
 Di bagian paling bawah setiap halaman publik ada catatan kecil **© 2026 YukMainDnD · Crafted by Yonaka**. Nama **Yonaka** adalah tautan yang terbuka di tab baru.
 

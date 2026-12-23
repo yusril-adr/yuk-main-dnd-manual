@@ -8,9 +8,38 @@
 
 **Cara membuka:** klik tombol merah **Dashboard** di bilah atas, atau **Open my Board** di Beranda.
 
-Kamu akan melihat judul **Dashboard** dan sapaan **Welcome, (namamu)**. Gunakan menu samping untuk membuka bagian lain. Lihat [Berpindah halaman](../getting-started.md#berpindah-halaman).
+Kamu akan melihat judul **Dashboard**, sapaan **Welcome, (namamu)**, dan tulisan **You're currently logged as** diikuti role yang sedang aktif, misalnya **Player**. Gunakan menu samping untuk membuka bagian lain. Lihat [Berpindah halaman](../getting-started.md#berpindah-halaman).
 
 ![Halaman Dashboard mode terang dengan sapaan Welcome, role Player, dan menu samping cokelat gelap berisi Board](../images/pemain-dashboard-1.png)
+
+## Menjadi Dungeon Master (Become a DM)
+
+**Untuk apa:** kalau kamu ingin membuat dan menjalankan Story sendiri, kamu bisa menambahkan role **Dungeon Master** ke akunmu sendiri, tanpa perlu meminta pengurus guild. Role yang sudah kamu punya tetap ada.
+
+**Siapa yang melihat tombolnya:** pengguna yang sudah masuk dengan akun biasa (bukan akun tamu), yang role aktifnya bisa membuka **Board** (misalnya **Player**), dan yang akunnya belum punya role **Dungeon Master**. Kalau akunmu sudah punya role **Dungeon Master**, tombol ini tidak muncul.
+
+**Cara membuka:** klik **Dashboard** di bilah atas.
+
+1. Di bawah tulisan **You're currently logged as …**, cari tulisan **Want to post stories?** lalu klik **Become a DM**.
+2. Jendela **Become a Dungeon Master?** terbuka dengan keterangan **This adds the Dungeon Master role to your account. You can then switch to that role when you want to run a story.**
+3. Klik **Become a DM** untuk melanjutkan, atau **Cancel** untuk membatalkan.
+
+![Halaman Dashboard dengan role Player dan tulisan "Want to post stories? Become a DM" di bawah "You're currently logged as Player"](../images/pemain-become-dm-1.png)
+
+![Jendela Become a Dungeon Master? dengan keterangan dan tombol Cancel dan Become a DM](../images/pemain-become-dm-2.png)
+
+**Hasilnya:** muncul pesan **You are now a Dungeon Master** dengan catatan **Switch to that role to start creating stories.** dan tombol **Switch role**. Role aktifmu belum berubah, jadi menu **Master** belum tampil.
+
+![Pesan You are now a Dungeon Master dengan catatan Switch to that role to start creating stories. dan tombol Switch role](../images/pemain-become-dm-3.png)
+
+Untuk mulai membuat Story:
+
+1. Klik **Switch role** pada pesan itu, atau buka menu avatar lalu pilih **Switch Role**.
+2. Di kolom **Role**, pilih **Dungeon Master**, lalu klik **Switch role**. Lihat [Memilih role](ganti-role.md).
+
+Setelah itu, menu samping menampilkan kelompok **Master**. Lihat [Ikhtisar untuk Dungeon Master](../dungeon-master/ikhtisar.md).
+
+> **Perlu kamu tahu:** Role **Dungeon Master** langsung ditambahkan begitu kamu mengonfirmasi. Tidak ada tahap persetujuan dari pengurus guild.
 
 ## Story-ku (My Stories)
 

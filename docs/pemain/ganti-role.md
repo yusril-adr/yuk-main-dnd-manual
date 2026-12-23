@@ -23,6 +23,8 @@
 
 **Hasilnya:** muncul pesan **Role switched successfully**. Kamu dibawa kembali ke halaman yang tadi ingin kamu buka, atau ke Dashboard kalau kamu membuka halaman ini dari menu avatar. Menu samping Dashboard langsung menyesuaikan dengan role barumu: **Board** untuk Player, **Master** untuk Dungeon Master.
 
+> **Tips:** Kalau kamu ingin membuat Story sendiri tetapi belum punya role **Dungeon Master**, kamu bisa menambahkannya sendiri dari halaman Dashboard. Lihat [Menjadi Dungeon Master (Become a DM)](dashboard.md#menjadi-dungeon-master-become-a-dm).
+
 ## Kalau tidak ada role
 
 Kalau akunmu belum diberi role sama sekali, kolom **Role** tidak bisa dipilih dan muncul catatan **No roles are available for this account.** Hubungi pengurus guild supaya akunmu diberi role.

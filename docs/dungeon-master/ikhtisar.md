@@ -5,7 +5,7 @@ Bagian ini untuk kamu yang menjalankan Story sebagai **Dungeon Master** (DM). Se
 ## Masuk sebagai Dungeon Master
 
 1. Masuk ke akunmu. Lihat [Mulai di sini](../getting-started.md#masuk-ke-akun).
-2. Pastikan role yang aktif adalah **Dungeon Master**. Kalau belum, buka menu avatar, pilih **Switch Role**, lalu pilih role itu. Lihat [Memilih role](../pemain/ganti-role.md).
+2. Pastikan role yang aktif adalah **Dungeon Master**. Kalau belum, buka menu avatar, pilih **Switch Role**, lalu pilih role itu. Lihat [Memilih role](../pemain/ganti-role.md). Kalau akunmu belum punya role **Dungeon Master** sama sekali, kamu bisa menambahkannya sendiri dari halaman Dashboard. Lihat [Menjadi Dungeon Master (Become a DM)](../pemain/dashboard.md#menjadi-dungeon-master-become-a-dm).
 3. Klik **Dashboard** di bilah atas.
 
 ## Menu samping untuk Dungeon Master

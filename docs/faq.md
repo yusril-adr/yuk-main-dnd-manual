@@ -16,6 +16,10 @@ Kamu hanya diminta memilih role kalau akunmu belum punya role aktif. Pilih role 
 
 Menu di Dashboard mengikuti role yang sedang aktif. Dengan role **Player** kamu melihat kelompok **Board**; dengan role **Dungeon Master** kamu melihat kelompok **Master**. Ganti role lewat menu avatar (**Switch Role**). Kalau role yang kamu butuhkan tidak ada di pilihan, hubungi pengurus guild.
 
+### Bagaimana cara menjadi Dungeon Master?
+
+Kalau akunmu belum punya role **Dungeon Master**, buka **Dashboard** dengan role Player. Di bawah tulisan **You're currently logged as …**, klik **Become a DM** di sebelah **Want to post stories?**, lalu konfirmasi di jendela **Become a Dungeon Master?**. Role itu langsung ditambahkan tanpa perlu persetujuan pengurus guild. Setelah itu, ganti ke role **Dungeon Master** lewat **Switch Role**. Lihat [Menjadi Dungeon Master (Become a DM)](pemain/dashboard.md#menjadi-dungeon-master-become-a-dm).
+
 ### Story-nya sudah penuh. Apakah aku masih bisa ikut?
 
 Bisa. Saat semua jatah pemain terisi, kamu tetap bisa bergabung sebagai penonton lewat tombol **Join as viewer**. Jatah pemain hanya menentukan berapa orang yang dihadiahi di akhir. Bicarakan dengan Dungeon Master kalau kamu ingin jadi pemain cadangan.
@@ -98,7 +102,7 @@ Bisa. Klik ikon tema (label aksesibilitasnya **Toggle theme**) di bilah atas, di
 
 ### Legends di Beranda dan di Guildmates kok berbeda?
 
-Itu memang berbeda: Beranda menampilkan Legends **bulan lalu**, sedangkan halaman Guildmates menampilkan Legends **bulan ini** ("so far").
+Itu memang berbeda: Beranda menampilkan Legends **bulan lalu**, sedangkan halaman Guildmates pertama kali menampilkan Legends **bulan ini** ("so far"). Di halaman Guildmates, kamu juga bisa melihat Legends bulan-bulan sebelumnya dengan panah kiri (**Previous month**) di bawah judul Legends; di bulan sebelumnya, tambahan EXP ditulis dengan keterangan **earned**. Lihat [Melihat Legends bulan sebelumnya](pengunjung/guildmates.md#melihat-legends-bulan-sebelumnya).
 
 ### Fotoku sudah diunggah, tapi kok belum berubah?
 
@@ -107,6 +111,10 @@ Setelah memilih foto di Pengaturan, kamu masih perlu klik **Save**. Lihat [Mengg
 ### Apakah Events sudah bisa dipakai?
 
 Sudah. Kamu bisa melihat papan Events, membuka detail Event, bergabung atau keluar dari party, dan berkomentar di Tavern Talk. Event yang sudah kamu ikuti tampil di halaman **My Events**. Lihat [Papan Events dan detail Event](pengunjung/event.md) dan [Event-ku (My Events)](pemain/events.md).
+
+### Di mana aku bisa melihat jadwal Story dan Event sekaligus?
+
+Di halaman **Schedules**, yang bisa dibuka dari menu **Schedules** di bilah atas. Halaman ini menampilkan Story dan Event dalam satu kalender per bulan, dalam tampilan **Month** atau **List**. Lihat [Jadwal (Schedules)](pengunjung/jadwal.md).
 
 ### Apakah Goods sudah bisa dipakai?
 

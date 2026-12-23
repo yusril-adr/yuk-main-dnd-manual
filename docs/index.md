@@ -16,7 +16,7 @@ Panduan ini ditulis untuk tiga jenis pembaca:
 
 | Kamu adalah… | Yang bisa kamu lakukan | Mulai baca dari |
 | --- | --- | --- |
-| Pengunjung (belum masuk) | Melihat Beranda, papan Story (Stories), papan Events, dan daftar Guildmates | [Beranda](pengunjung/beranda.md) |
+| Pengunjung (belum masuk) | Melihat Beranda, papan Story (Stories), papan Events, kalender jadwal (Schedules), dan daftar Guildmates | [Beranda](pengunjung/beranda.md) |
 | Pemain (sudah punya akun) | Ikut Story atau Event, berkomentar di Tavern Talk, melihat Story-mu dan Event-mu, cek saldo EXP dan Gold, ubah profil | [Mulai di sini](getting-started.md) |
 | Dungeon Master | Membuat, menerbitkan, dan menyelesaikan Story | [Ikhtisar Dungeon Master](dungeon-master/ikhtisar.md) |
 
@@ -31,12 +31,13 @@ Panduan ini ditulis untuk tiga jenis pembaca:
 - [Beranda](pengunjung/beranda.md)
 - [Papan Story dan detail Story](pengunjung/quest.md)
 - [Papan Events dan detail Event](pengunjung/event.md)
+- [Jadwal (Schedules)](pengunjung/jadwal.md)
 - [Guildmates dan kartu petualang](pengunjung/guildmates.md)
 - [Goods (segera hadir)](pengunjung/barang.md)
 
 ### Untuk pemain
 - [Memilih role (Switch Role)](pemain/ganti-role.md)
-- [Dashboard dan Story-ku (My Stories)](pemain/dashboard.md)
+- [Dashboard, Story-ku (My Stories), dan Menjadi Dungeon Master](pemain/dashboard.md)
 - [Event-ku (My Events)](pemain/events.md)
 - [Tavern Talk: komentar, balasan, dan reaksi](pemain/komentar.md)
 - [Saldo EXP dan Gold (Balances)](pemain/saldo.md)

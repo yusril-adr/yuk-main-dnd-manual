@@ -23,6 +23,7 @@ Kebanyakan masalah bisa diselesaikan dengan memuat ulang halaman atau masuk ulan
 | **Could not load your stories** / **Could not load this story** | My Stories / Story Detail | Klik **Try again** |
 | **Couldn't load party members.** | Kartu Party | Klik **Try again** |
 | **Could not load the ledger** | Balances | Klik **Try again** |
+| **The calendar could not be fetched** | Schedules | Klik **Try again** |
 | **Page not found** | Di mana saja | Alamatnya salah, atau data yang dicari sudah tidak ada. Klik **Go to Home**. |
 | **Page not found** saat membuka detail Story di My Stories | Story Detail (Board) | Kamu bukan (atau sudah bukan) anggota party Story itu. Halaman ini hanya bisa dibuka untuk Story yang kamu ikuti. Buka Story-nya lewat [papan Story](pengunjung/quest.md) dan bergabung dulu. |
 
